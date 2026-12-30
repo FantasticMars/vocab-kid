@@ -730,3 +730,51 @@ button.wrong-pick, .letter-slot.wrong-pick { background: #ffe0e0 !important; bor
   .rd-ptext { font-size: 1.3rem; }
   .rd-alex .rd-ptext { font-size: 1.75rem; }
 }
+
+/* ===== v16: Alex 听写错题专项复习 ===== */
+.rv-entry {
+  width: 100%; margin: 0 0 14px; min-height: 84px;
+  display: flex; align-items: center; gap: 12px; text-align: left;
+  background: #fff7ef; color: var(--ink); border: 3px solid #e17055;
+  box-shadow: var(--shadow); border-radius: 20px; padding: 14px 16px;
+}
+.rv-entry strong { display: block; font-size: 1.15rem; color: #d35400; }
+.rv-entry .small { display: block; margin-top: 4px; font-weight: 500; }
+.rv-entry-emoji { font-size: 2rem; flex: none; }
+.rv-hero h2 { color: #d35400; }
+.rv-filters { display: grid; gap: 10px; margin: 10px 0; }
+@media (min-width: 600px) { .rv-filters { grid-template-columns: 1fr 1fr; } }
+.rv-chip {
+  background: #fff; color: var(--ink); border: 3px solid #f0d2c4;
+  box-shadow: none; min-height: 64px; font-size: 1.05rem;
+}
+.rv-chip.selected { border-color: #e17055; background: #fff4ee; color: #d35400; }
+.rv-sum { margin: 8px 0 0; }
+.rv-modes .mode-btn { border-color: #fab1a0; }
+.rv-word-list { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.rv-word {
+  background: #fff; color: var(--ink); border: 2px solid #eee; box-shadow: none;
+  min-height: 88px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+  padding: 8px;
+}
+.rv-word.weak { border-color: #fdcb6e; background: #fffaf0; }
+.rv-word.mastered { border-color: #55efc4; background: #f3fffb; }
+.rv-word-py { font-size: 0.85rem; color: var(--muted); font-weight: 600; }
+.rv-word-w { font-size: 1.45rem; font-weight: 800; letter-spacing: 0.04em; }
+.rv-miss { color: #d35400; background: #ffe8d6; border-radius: 6px; padding: 0 2px; }
+.rv-badge { font-size: 0.78rem; color: var(--muted); font-weight: 700; }
+.rv-badge.ok { color: #00896b; }
+.rv-big { text-align: center; font-size: 2.4rem; font-weight: 900; margin: 8px 0 12px; letter-spacing: 0.08em; }
+.rv-compare { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 8px 0; }
+.rv-compare > div { background: #fffaf6; border-radius: 14px; padding: 10px; text-align: center; }
+.rv-compare strong { display: block; margin-top: 4px; font-size: 1.15rem; }
+.rv-tip { background: #f4fffb; border-radius: 14px; padding: 10px 12px; line-height: 1.5; }
+.rv-mini-row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 8px 0; }
+.rv-mini { text-align: center; }
+.rv-mini .zh-pad { margin: 6px auto; }
+.rv-poem-card { margin: 10px 0 14px; }
+.rv-poem-title { font-weight: 800; margin-bottom: 6px; }
+.rv-poem-line { display: flex; justify-content: space-between; gap: 8px; padding: 8px 0; border-bottom: 1px dashed #eee; }
+.rv-poem-line.need { color: #d35400; font-weight: 700; }
+.rv-poem-big { text-align: center; font-size: 1.7rem; font-weight: 800; line-height: 1.6; margin: 10px 0; }
+.rv-blank { display: inline-block; min-width: 1.1em; color: #d35400; }

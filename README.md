@@ -41,6 +41,7 @@ python3 -m http.server 8765
   已放在 `data/hanzi/<字>.json`，不依赖 CDN。
 - 模式：认字卡、读音、组词、选词填空、描红、默写、听写挑战（计时+最好成绩）、错字复习。
 - 语文进度保存在同一个 localStorage 档案下的 `hanzi` 字段，与英文进度互不影响。
+- **听写错题专项（v16）**：Alex 语文首页和科目页有入口「12.29–12.30 听写错题专项复习」。也可直接打开 `#dictation-review`。内容在 `data/alex-dictation-review.json`（12月29日、12月30日错词 + 《望天门山》《早发白帝城》）。可按日期筛选，练习认读对比、手写、听写、古诗填空和专项小测验。掌握情况存在 `hanzi.dictationReview`。
 
 ## Emma English 系统（v11，v12 简化入口）
 Emma 选「英文」后进入五条路线（v15 加了「阅读」）：
