@@ -7,7 +7,7 @@
   <meta name="apple-mobile-web-app-title" content="单词小达人" />
   <title>单词小达人 · 英文 + 语文</title>
   <link rel="icon" href="data:," />
-  <link rel="stylesheet" href="style.css?v=15" />
+  <link rel="stylesheet" href="style.css?v=16" />
 </head>
 <body>
   <header class="app-header">
@@ -50,6 +50,13 @@
           <span class="subject-desc" id="subject-zh-desc">生字 · 读音 · 组词 · 写字 · 听写</span>
         </button>
       </div>
+      <button type="button" class="rv-entry" id="btn-subject-review" hidden>
+        <span class="rv-entry-emoji">📝</span>
+        <span>
+          <strong>12.29–12.30 听写错题专项复习</strong>
+          <span class="small muted">Alex 专用 · 点这里直接开始</span>
+        </span>
+      </button>
     </div>
   </section>
 
@@ -233,6 +240,13 @@
   </nav>
 
   <section id="screen-zh-home" class="screen">
+    <button type="button" class="rv-entry" id="btn-zh-dictation-review">
+      <span class="rv-entry-emoji">📝</span>
+      <span>
+        <strong>12.29–12.30 听写错题专项复习</strong>
+        <span class="small muted">两天听写里写错的词语和古诗 · 点这里直接练</span>
+      </span>
+    </button>
     <div class="card" id="zh-units-card">
       <h2>① 选单元</h2>
       <p class="muted small">可以选一个，也可以多选几个单元一起练。</p>
@@ -348,6 +362,10 @@
     </div>
   </section>
 
+  <section id="screen-dictation-review" class="screen">
+    <div id="rv-root"></div>
+  </section>
+
   <!-- 综合测试报告（英文 / 语文 共用） -->
   <section id="screen-test-report" class="screen">
     <div class="card" style="text-align:center">
@@ -389,11 +407,12 @@
   </div>
 
   <p class="footer-note">离线可用 · 进度按档案保存在本机 · 适合 iPad</p>
-  <script src="lib/hanzi-writer.min.js?v=15"></script>
-  <script src="testkit.js?v=15"></script>
-  <script src="app.js?v=15"></script>
-  <script src="emma.js?v=15"></script>
-  <script src="reading.js?v=15"></script>
-  <script src="hanzi.js?v=15"></script>
+  <script src="lib/hanzi-writer.min.js?v=16"></script>
+  <script src="testkit.js?v=16"></script>
+  <script src="app.js?v=16"></script>
+  <script src="emma.js?v=16"></script>
+  <script src="reading.js?v=16"></script>
+  <script src="hanzi.js?v=16"></script>
+  <script src="review.js?v=16"></script>
 </body>
 </html>

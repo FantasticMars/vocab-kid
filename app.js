@@ -446,6 +446,7 @@
     });
     $("#btn-profile-chip").hidden = true;
     if (window.__zh && window.__zh.leave) window.__zh.leave();
+    if (window.__dictationReview && window.__dictationReview.leave) window.__dictationReview.leave();
     setSubjectUI(null);
     showScreen("profiles");
     $("#app-status").textContent = "先选一个小朋友档案";
@@ -496,6 +497,8 @@
       stopSpeak();
     } catch (e) {}
     if (window.__zh && window.__zh.leave) window.__zh.leave();
+    if (window.__dictationReview && window.__dictationReview.leave) window.__dictationReview.leave();
+    if (window.__dictationReview && window.__dictationReview.syncSubjectEntry) window.__dictationReview.syncSubjectEntry();
     setSubjectUI(null);
     $("#subject-title").textContent = def.name + "，今天学什么？";
     const zhBtn = $("#btn-subject-zh");
@@ -2101,6 +2104,8 @@
     getAdvanceMode,
     showSubjectPicker,
     getActiveProfileId: () => activeProfileId,
+    selectProfile: (id) => selectProfile(id),
+    enterChinese: () => enterChinese(),
     enterEnglishTextbook,
     startSynth,
     speak: (t) => speak(t),

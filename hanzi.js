@@ -276,7 +276,7 @@
 
   function enter(def) {
     status("加载字库…");
-    loadData(def)
+    return loadData(def)
       .then(() => {
         goHome();
       })
@@ -1306,6 +1306,7 @@
   function bind() {
     $$("#zh-nav button").forEach((b) => b.addEventListener("click", () => {
       if (!ZH) return;
+      if (window.__dictationReview && window.__dictationReview.leave) window.__dictationReview.leave();
       const id = b.dataset.zhnav;
       if (id === "home") goHome();
       else if (id === "list") { leave(); show("zh-list", "list"); renderList(); }
@@ -1340,7 +1341,7 @@
     $("#zh-modal").addEventListener("click", (e) => { if (e.target.id === "zh-modal") closeModal(); });
     $("#zh-clear-progress").addEventListener("click", () => {
       if (confirm("确定清空语文的进度、错字和听写纪录吗？（英文进度不受影响）")) {
-        zupdate((h) => { h.progress = {}; h.history = []; h.bests = {}; h.tests = []; });
+        zupdate((h) => { h.progress = {}; h.history = []; h.bests = {}; h.tests = []; h.dictationReview = { items: {}, history: [] }; });
         renderProgress();
       }
     });
